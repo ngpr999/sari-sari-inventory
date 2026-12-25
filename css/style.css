@@ -1,0 +1,25 @@
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; font-family: system-ui, Arial, sans-serif; background: #f3f6f4; color: #1d2521; }
+header { background: #0b6e4f; color: #fff; padding: 16px; font-size: 1.2rem; font-weight: 700; }
+main { max-width: 600px; margin: 0 auto; padding: 16px 16px 90px; }
+h2 { font-size: 1.05rem; }
+label { display: block; margin-bottom: 12px; }
+input, select, textarea, button { width: 100%; min-height: 48px; font: inherit; padding: 10px; border-radius: 8px; border: 1px solid #9aaba2; background: #fff; color: inherit; margin-top: 4px; }
+button { background: #0b6e4f; border-color: #0b6e4f; color: #fff; font-weight: 600; margin-bottom: 8px; }
+button.plain { background: #fff; color: #0b6e4f; }
+#stats { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.stat, .card { background: #fff; border: 1px solid #d5dfd9; border-radius: 8px; padding: 12px; }
+.stat b { display: block; font-size: 1.8rem; }
+.card { margin-top: 8px; border-left: 6px solid #0b6e4f; }
+.card.low { border-left-color: #c77c00; }
+.card.out { border-left-color: #b3261e; }
+.row { display: flex; gap: 8px; }
+nav { position: fixed; bottom: 0; left: 0; right: 0; display: flex; background: #fff; border-top: 1px solid #d5dfd9; padding-bottom: env(safe-area-inset-bottom); }
+nav button { background: none; border: 0; border-radius: 0; color: #56665e; font-size: .75rem; margin: 0; padding: 8px 2px; min-height: 56px; }
+nav button.active { color: #0b6e4f; border-top: 3px solid #0b6e4f; }
+
+/* Inventory tab: stock color on the top edge */
+#list .card { border: 1px solid #d5dfd9; border-top: 6px solid #0b6e4f; }
+#list .card.low { border-top-color: #c77c00; }
+#list .card.out { border-top-color: #b3261e; }
